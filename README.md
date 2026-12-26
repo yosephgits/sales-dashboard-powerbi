@@ -1,6 +1,4 @@
 # sales-dashboard-powerbi
-# Sales Dashboard (Power BI)
-
 An interactive dashboard that shows sales performance by time, product,
 category and country.
 
