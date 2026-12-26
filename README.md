@@ -1,4 +1,3 @@
-# sales-dashboard-powerbi
 An interactive dashboard that shows sales performance by time, product,
 category and country.
 
